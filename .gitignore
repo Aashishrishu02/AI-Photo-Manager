@@ -1,0 +1,32 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Node dependencies & builds
+node_modules/
+dist/
+build/
+.npm/
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Local databases & uploads
+*.db
+backend/data/
+backend/workers/__pycache__/
+backend/api/endpoints/__pycache__/
+backend/models/__pycache__/
+backend/repositories/__pycache__/
+backend/services/__pycache__/
+backend/database/__pycache__/
